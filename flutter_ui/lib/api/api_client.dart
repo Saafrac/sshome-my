@@ -9,11 +9,11 @@ import '../storage/token_storage.dart';
 
 String _resolveBaseUrl() {
   // Web uses the same origin host; adjust if you proxy.
-  if (kIsWeb) return 'http://localhost:8083';
+  if (kIsWeb) return 'http://localhost:8099';
   // Android emulator maps host loopback to 10.0.2.2
-  if (Platform.isAndroid) return 'http://10.0.2.2:8083';
+  if (Platform.isAndroid) return 'http://10.0.2.2:8099';
   // iOS simulator / desktop
-  return 'http://localhost:8083';
+  return 'http://localhost:8099';
 }
 
 class ApiClient {
